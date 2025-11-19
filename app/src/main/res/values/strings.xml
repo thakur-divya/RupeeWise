@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RupeeWise</string>
+    <string name="title_activity_add_expense">AddExpenseActivity</string>
+    <string name="title_activity_add_income">AddIncomeActivity</string>
+    <string name="title_activity_view_reports">ViewReportsActivity</string>
+    <string name="title_activity_settings">SettingsActivity</string>
+</resources>

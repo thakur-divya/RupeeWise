@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 🌈 Base App Theme -->
+    <style name="Theme.RupeeWise" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand colors -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+
+        <!-- Match system theme for status bar & navigation bar -->
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+
+        <!-- Make sure text/icons in status bar are visible -->
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Ensure content fits system bars -->
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+
+    <!-- 🌙 No Action Bar Theme (for Splash & Main) -->
+    <style name="Theme.RupeeWise.NoActionBar" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Removed windowFullscreen (causes zoom) -->
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+
+    <!-- 💫 Splash Theme -->
+    <style name="Theme.RupeeWise.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
+        <item name="android:windowSplashScreenAnimationDuration">2000</item>
+        <item name="android:windowSplashScreenBrandingImage">@drawable/ic_launcher_foreground</item>
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>
